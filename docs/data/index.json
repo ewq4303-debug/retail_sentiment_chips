@@ -1,71 +1,71 @@
 {
-  "generated_at": "2026-11-21T08:14:02.284784+00:00",
+  "generated_at": "2026-11-24T10:51:38.707329+00:00",
   "backend": "finmind",
   "stocks": [
     {
       "stock_id": "2330",
-      "as_of": "2026-11-21",
+      "as_of": "2026-11-24",
       "latest_signal": "PROVISIONAL",
       "latest_label": "暫定（集保未出）",
-      "latest_strength": 2.7477,
+      "latest_strength": 0.0207,
       "settled_signal": "CONFIRMED",
       "settled_label": "強空",
-      "settled_strength": 0.062,
+      "settled_strength": 0.0573,
       "settled_date": "2026-11-19",
-      "latest_retail_net_flow_bps": -18.5915,
-      "latest_divergence": 5.4954
+      "latest_retail_net_flow_bps": -0.3045,
+      "latest_divergence": 0.0415
     },
     {
       "stock_id": "2317",
-      "as_of": "2026-11-21",
+      "as_of": "2026-11-24",
       "latest_signal": "PROVISIONAL",
       "latest_label": "暫定（集保未出）",
-      "latest_strength": 0.1172,
+      "latest_strength": 0.0517,
       "settled_signal": "CONFIRMED",
       "settled_label": "強空",
-      "settled_strength": 0.1974,
+      "settled_strength": 0.1853,
       "settled_date": "2026-11-19",
-      "latest_retail_net_flow_bps": -1.8663,
-      "latest_divergence": 0.2344
+      "latest_retail_net_flow_bps": -0.6988,
+      "latest_divergence": 0.1034
     },
     {
       "stock_id": "2454",
-      "as_of": "2026-11-21",
+      "as_of": "2026-11-24",
       "latest_signal": "PROVISIONAL",
       "latest_label": "暫定（集保未出）",
-      "latest_strength": 0.4699,
+      "latest_strength": 0.2542,
       "settled_signal": "NOISE",
       "settled_label": "雜訊／未留倉（湊張過水）",
       "settled_strength": 0.0,
       "settled_date": "2026-11-19",
-      "latest_retail_net_flow_bps": -11.8264,
-      "latest_divergence": 0.9398
+      "latest_retail_net_flow_bps": -2.4827,
+      "latest_divergence": 0.5084
     },
     {
       "stock_id": "0050",
-      "as_of": "2026-11-21",
+      "as_of": "2026-11-24",
       "latest_signal": "PROVISIONAL",
       "latest_label": "暫定（集保未出）",
-      "latest_strength": 2.0005,
+      "latest_strength": 0.3497,
       "settled_signal": "CONFIRMED",
       "settled_label": "強空",
-      "settled_strength": 1.6574,
+      "settled_strength": 1.6533,
       "settled_date": "2026-11-19",
-      "latest_retail_net_flow_bps": -120.2722,
-      "latest_divergence": 4.001
+      "latest_retail_net_flow_bps": -3.1639,
+      "latest_divergence": 0.6995
     },
     {
       "stock_id": "2603",
-      "as_of": "2026-11-21",
+      "as_of": "2026-11-24",
       "latest_signal": "PROVISIONAL",
       "latest_label": "暫定（集保未出）",
-      "latest_strength": 0.3591,
+      "latest_strength": 0.2214,
       "settled_signal": "CONFIRMED",
       "settled_label": "強空",
-      "settled_strength": 0.1352,
+      "settled_strength": 0.1342,
       "settled_date": "2026-11-12",
-      "latest_retail_net_flow_bps": -0.1179,
-      "latest_divergence": -0.7182
+      "latest_retail_net_flow_bps": 0.1952,
+      "latest_divergence": -0.4429
     }
   ]
 }
