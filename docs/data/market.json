@@ -247,13 +247,21 @@
       "scissor_level": 41.5674,
       "scissor_momentum": 0.042,
       "n_stocks": 2986
+    },
+    {
+      "snapshot_date": "2026-12-04",
+      "sr_pct": 9.8948,
+      "hb_pct": 51.5361,
+      "scissor_level": 41.6413,
+      "scissor_momentum": 0.0739,
+      "n_stocks": 2988
     }
   ],
   "latest": {
-    "snapshot_date": "2026-11-27",
-    "sr_pct": 9.927,
-    "hb_pct": 51.4945,
-    "scissor_momentum": 0.042,
+    "snapshot_date": "2026-12-04",
+    "sr_pct": 9.8948,
+    "hb_pct": 51.5361,
+    "scissor_momentum": 0.0739,
     "tilt": "大戶集中"
   }
 }
