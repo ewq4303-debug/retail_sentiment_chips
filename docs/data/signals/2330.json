@@ -558,861 +558,868 @@
       "date": "2026-06-18",
       "signal": "CONFIRMED",
       "label": "強空",
-      "strength": 0.2211,
+      "strength": 0.2206,
       "matrix_cell": "買/賣/散戶增"
     },
     {
       "date": "2026-06-22",
       "signal": "CONFIRMED",
       "label": "強空",
-      "strength": 0.2211,
+      "strength": 0.2206,
       "matrix_cell": "買/買/散戶增"
     },
     {
       "date": "2026-06-23",
       "signal": "CONFIRMED",
       "label": "強空",
-      "strength": 0.2211,
+      "strength": 0.2206,
       "matrix_cell": "買/賣/散戶增"
     },
     {
       "date": "2026-06-24",
       "signal": "CONFIRMED",
       "label": "強空",
-      "strength": 0.2211,
+      "strength": 0.2206,
       "matrix_cell": "賣/買/散戶增"
     },
     {
       "date": "2026-06-25",
       "signal": "CONFIRMED",
       "label": "強空",
-      "strength": 0.2211,
+      "strength": 0.2206,
       "matrix_cell": "賣/賣/散戶增"
     },
     {
       "date": "2026-06-26",
       "signal": "PENDING",
       "label": "待確認（流量與存量衝突）",
-      "strength": 0.2848,
+      "strength": 0.2827,
       "matrix_cell": "賣/賣/散戶增"
     },
     {
       "date": "2026-06-29",
       "signal": "PENDING",
       "label": "待確認（流量與存量衝突）",
-      "strength": 0.2848,
+      "strength": 0.2827,
       "matrix_cell": "買/賣/散戶增"
     },
     {
       "date": "2026-06-30",
       "signal": "PENDING",
       "label": "待確認（流量與存量衝突）",
-      "strength": 0.2848,
+      "strength": 0.2827,
       "matrix_cell": "買/賣/散戶增"
     },
     {
       "date": "2026-07-01",
       "signal": "PENDING",
       "label": "待確認（流量與存量衝突）",
-      "strength": 0.2848,
+      "strength": 0.2827,
       "matrix_cell": "買/賣/散戶增"
     },
     {
       "date": "2026-07-02",
       "signal": "PENDING",
       "label": "待確認（流量與存量衝突）",
-      "strength": 0.2848,
+      "strength": 0.2827,
       "matrix_cell": "賣/賣/散戶增"
     },
     {
       "date": "2026-07-03",
       "signal": "PENDING",
       "label": "待確認（流量與存量衝突）",
-      "strength": 0.3703,
+      "strength": 0.368,
       "matrix_cell": "賣/賣/散戶增"
     },
     {
       "date": "2026-07-06",
       "signal": "PENDING",
       "label": "待確認（流量與存量衝突）",
-      "strength": 0.3703,
+      "strength": 0.368,
       "matrix_cell": "買/賣/散戶增"
     },
     {
       "date": "2026-07-07",
       "signal": "PENDING",
       "label": "待確認（流量與存量衝突）",
-      "strength": 0.3703,
+      "strength": 0.368,
       "matrix_cell": "買/賣/散戶增"
     },
     {
       "date": "2026-07-08",
       "signal": "PENDING",
       "label": "待確認（流量與存量衝突）",
-      "strength": 0.3703,
+      "strength": 0.368,
       "matrix_cell": "買/賣/散戶增"
     },
     {
       "date": "2026-07-09",
       "signal": "PENDING",
       "label": "待確認（流量與存量衝突）",
-      "strength": 0.1359,
+      "strength": 0.135,
       "matrix_cell": "賣/賣/散戶增"
     },
     {
       "date": "2026-07-13",
       "signal": "PENDING",
       "label": "待確認（流量與存量衝突）",
-      "strength": 0.1359,
+      "strength": 0.135,
       "matrix_cell": "買/賣/散戶增"
     },
     {
       "date": "2026-07-14",
       "signal": "PENDING",
       "label": "待確認（流量與存量衝突）",
-      "strength": 0.1359,
+      "strength": 0.135,
       "matrix_cell": "賣/賣/散戶增"
     },
     {
       "date": "2026-07-15",
       "signal": "PENDING",
       "label": "待確認（流量與存量衝突）",
-      "strength": 0.1359,
+      "strength": 0.135,
       "matrix_cell": "買/買/散戶增"
     },
     {
       "date": "2026-07-16",
       "signal": "PENDING",
       "label": "待確認（流量與存量衝突）",
-      "strength": 0.1359,
+      "strength": 0.135,
       "matrix_cell": "買/買/散戶增"
     },
     {
       "date": "2026-07-17",
       "signal": "CONFIRMED",
       "label": "強空",
-      "strength": 1.5714,
+      "strength": 1.5476,
       "matrix_cell": "賣/買/散戶增"
     },
     {
       "date": "2026-07-20",
       "signal": "CONFIRMED",
       "label": "強空",
-      "strength": 1.5714,
+      "strength": 1.5476,
       "matrix_cell": "買/買/散戶增"
     },
     {
       "date": "2026-07-21",
       "signal": "CONFIRMED",
       "label": "強空",
-      "strength": 1.5714,
+      "strength": 1.5476,
       "matrix_cell": "買/買/散戶增"
     },
     {
       "date": "2026-07-22",
       "signal": "CONFIRMED",
       "label": "強空",
-      "strength": 1.5714,
+      "strength": 1.5476,
       "matrix_cell": "買/賣/散戶增"
     },
     {
       "date": "2026-07-23",
       "signal": "CONFIRMED",
       "label": "強空",
-      "strength": 1.5714,
-      "matrix_cell": "賣/賣/散戶增"
+      "strength": 1.5476,
+      "matrix_cell": "賣/買/散戶增"
     },
     {
       "date": "2026-07-24",
       "signal": "CONFIRMED",
       "label": "強空",
-      "strength": 0.3028,
+      "strength": 0.3189,
       "matrix_cell": "賣/賣/散戶增"
     },
     {
       "date": "2026-07-27",
       "signal": "CONFIRMED",
       "label": "強空",
-      "strength": 0.3028,
+      "strength": 0.3189,
       "matrix_cell": "買/賣/散戶增"
     },
     {
       "date": "2026-07-28",
       "signal": "CONFIRMED",
       "label": "強空",
-      "strength": 0.3028,
+      "strength": 0.3189,
       "matrix_cell": "賣/賣/散戶增"
     },
     {
       "date": "2026-07-29",
       "signal": "CONFIRMED",
       "label": "強空",
-      "strength": 0.3028,
+      "strength": 0.3189,
       "matrix_cell": "賣/買/散戶增"
     },
     {
       "date": "2026-07-30",
       "signal": "CONFIRMED",
       "label": "強空",
-      "strength": 0.3028,
+      "strength": 0.3189,
       "matrix_cell": "買/賣/散戶增"
     },
     {
       "date": "2026-07-31",
       "signal": "CONFIRMED",
       "label": "強多",
-      "strength": 0.8271,
+      "strength": 0.8312,
       "matrix_cell": "買/賣/大戶增"
     },
     {
       "date": "2026-08-03",
       "signal": "CONFIRMED",
       "label": "強多",
-      "strength": 0.8271,
+      "strength": 0.8312,
       "matrix_cell": "賣/賣/大戶增"
     },
     {
       "date": "2026-08-04",
       "signal": "CONFIRMED",
       "label": "強多",
-      "strength": 0.8271,
+      "strength": 0.8312,
       "matrix_cell": "賣/賣/大戶增"
     },
     {
       "date": "2026-08-05",
       "signal": "CONFIRMED",
       "label": "強多",
-      "strength": 0.8271,
+      "strength": 0.8312,
       "matrix_cell": "買/賣/大戶增"
     },
     {
       "date": "2026-08-06",
       "signal": "CONFIRMED",
       "label": "強多",
-      "strength": 0.8271,
+      "strength": 0.8312,
       "matrix_cell": "賣/賣/大戶增"
     },
     {
       "date": "2026-08-07",
       "signal": "CONFIRMED",
       "label": "強多",
-      "strength": 1.0423,
+      "strength": 1.046,
       "matrix_cell": "買/賣/大戶增"
     },
     {
       "date": "2026-08-10",
       "signal": "CONFIRMED",
       "label": "強多",
-      "strength": 1.0423,
+      "strength": 1.046,
       "matrix_cell": "買/賣/大戶增"
     },
     {
       "date": "2026-08-11",
       "signal": "CONFIRMED",
       "label": "強多",
-      "strength": 1.0423,
+      "strength": 1.046,
       "matrix_cell": "買/賣/大戶增"
     },
     {
       "date": "2026-08-12",
       "signal": "CONFIRMED",
       "label": "強多",
-      "strength": 1.0423,
+      "strength": 1.046,
       "matrix_cell": "買/賣/大戶增"
     },
     {
       "date": "2026-08-13",
       "signal": "CONFIRMED",
       "label": "強多",
-      "strength": 1.0423,
+      "strength": 1.046,
       "matrix_cell": "買/賣/大戶增"
     },
     {
       "date": "2026-08-14",
       "signal": "PENDING",
       "label": "待確認（流量與存量衝突）",
-      "strength": 0.3812,
+      "strength": 0.38,
       "matrix_cell": "賣/賣/散戶增"
     },
     {
       "date": "2026-08-17",
       "signal": "PENDING",
       "label": "待確認（流量與存量衝突）",
-      "strength": 0.3812,
+      "strength": 0.38,
       "matrix_cell": "買/賣/散戶增"
     },
     {
       "date": "2026-08-18",
       "signal": "PENDING",
       "label": "待確認（流量與存量衝突）",
-      "strength": 0.3812,
+      "strength": 0.38,
       "matrix_cell": "買/賣/散戶增"
     },
     {
       "date": "2026-08-19",
       "signal": "PENDING",
       "label": "待確認（流量與存量衝突）",
-      "strength": 0.3812,
+      "strength": 0.38,
       "matrix_cell": "賣/賣/散戶增"
     },
     {
       "date": "2026-08-20",
       "signal": "PENDING",
       "label": "待確認（流量與存量衝突）",
-      "strength": 0.3812,
+      "strength": 0.38,
       "matrix_cell": "買/賣/散戶增"
     },
     {
       "date": "2026-08-21",
       "signal": "CONFIRMED",
       "label": "強多",
-      "strength": 0.3554,
+      "strength": 0.3557,
       "matrix_cell": "買/賣/大戶增"
     },
     {
       "date": "2026-08-24",
       "signal": "CONFIRMED",
       "label": "強多",
-      "strength": 0.3554,
+      "strength": 0.3557,
       "matrix_cell": "買/賣/大戶增"
     },
     {
       "date": "2026-08-25",
       "signal": "CONFIRMED",
       "label": "強多",
-      "strength": 0.3554,
+      "strength": 0.3557,
       "matrix_cell": "買/賣/大戶增"
     },
     {
       "date": "2026-08-26",
       "signal": "CONFIRMED",
       "label": "強多",
-      "strength": 0.3554,
+      "strength": 0.3557,
       "matrix_cell": "買/賣/大戶增"
     },
     {
       "date": "2026-08-27",
       "signal": "CONFIRMED",
       "label": "強多",
-      "strength": 0.3554,
+      "strength": 0.3557,
       "matrix_cell": "買/賣/大戶增"
     },
     {
       "date": "2026-08-28",
       "signal": "CONFIRMED",
       "label": "強空",
-      "strength": 0.0657,
+      "strength": 0.0647,
       "matrix_cell": "買/買/散戶增"
     },
     {
       "date": "2026-08-31",
       "signal": "CONFIRMED",
       "label": "強空",
-      "strength": 0.0657,
+      "strength": 0.0647,
       "matrix_cell": "賣/買/散戶增"
     },
     {
       "date": "2026-09-01",
       "signal": "CONFIRMED",
       "label": "強空",
-      "strength": 0.0657,
+      "strength": 0.0647,
       "matrix_cell": "買/買/散戶增"
     },
     {
       "date": "2026-09-02",
       "signal": "CONFIRMED",
       "label": "強空",
-      "strength": 0.0657,
+      "strength": 0.0647,
       "matrix_cell": "賣/買/散戶增"
     },
     {
       "date": "2026-09-03",
       "signal": "CONFIRMED",
       "label": "強空",
-      "strength": 0.0657,
+      "strength": 0.0647,
       "matrix_cell": "買/買/散戶增"
     },
     {
       "date": "2026-09-04",
       "signal": "CONFIRMED",
       "label": "強多",
-      "strength": 1.3987,
+      "strength": 1.393,
       "matrix_cell": "買/賣/大戶增"
     },
     {
       "date": "2026-09-07",
       "signal": "CONFIRMED",
       "label": "強多",
-      "strength": 1.3987,
+      "strength": 1.393,
       "matrix_cell": "買/賣/大戶增"
     },
     {
       "date": "2026-09-08",
       "signal": "CONFIRMED",
       "label": "強多",
-      "strength": 1.3987,
+      "strength": 1.393,
       "matrix_cell": "買/賣/大戶增"
     },
     {
       "date": "2026-09-09",
       "signal": "CONFIRMED",
       "label": "強多",
-      "strength": 1.3987,
+      "strength": 1.393,
       "matrix_cell": "賣/賣/大戶增"
     },
     {
       "date": "2026-09-10",
       "signal": "CONFIRMED",
       "label": "強多",
-      "strength": 1.3987,
+      "strength": 1.393,
       "matrix_cell": "賣/賣/大戶增"
     },
     {
       "date": "2026-09-11",
       "signal": "CONFIRMED",
       "label": "強空",
-      "strength": 0.5103,
+      "strength": 0.5148,
       "matrix_cell": "賣/賣/散戶增"
     },
     {
       "date": "2026-09-14",
       "signal": "CONFIRMED",
       "label": "強空",
-      "strength": 0.5103,
+      "strength": 0.5148,
       "matrix_cell": "賣/買/散戶增"
     },
     {
       "date": "2026-09-15",
       "signal": "CONFIRMED",
       "label": "強空",
-      "strength": 0.5103,
+      "strength": 0.5148,
       "matrix_cell": "賣/買/散戶增"
     },
     {
       "date": "2026-09-16",
       "signal": "CONFIRMED",
       "label": "強空",
-      "strength": 0.5103,
+      "strength": 0.5148,
       "matrix_cell": "賣/買/散戶增"
     },
     {
       "date": "2026-09-17",
       "signal": "CONFIRMED",
       "label": "強空",
-      "strength": 0.5103,
+      "strength": 0.5148,
       "matrix_cell": "買/買/散戶增"
     },
     {
       "date": "2026-09-18",
       "signal": "CONFIRMED",
       "label": "強多",
-      "strength": 0.7204,
+      "strength": 0.7358,
       "matrix_cell": "買/賣/大戶增"
     },
     {
       "date": "2026-09-21",
       "signal": "CONFIRMED",
       "label": "強多",
-      "strength": 0.7204,
+      "strength": 0.7358,
       "matrix_cell": "買/賣/大戶增"
     },
     {
       "date": "2026-09-22",
       "signal": "CONFIRMED",
       "label": "強多",
-      "strength": 0.7204,
+      "strength": 0.7358,
       "matrix_cell": "賣/賣/大戶增"
     },
     {
       "date": "2026-09-23",
       "signal": "CONFIRMED",
       "label": "強多",
-      "strength": 0.7204,
+      "strength": 0.7358,
       "matrix_cell": "買/賣/大戶增"
     },
     {
       "date": "2026-09-24",
-      "signal": "CONFIRMED",
-      "label": "強多",
-      "strength": 0.0004,
+      "signal": "PENDING",
+      "label": "待確認（流量與存量衝突）",
+      "strength": 0.0022,
       "matrix_cell": "賣/賣/大戶增"
     },
     {
       "date": "2026-09-29",
-      "signal": "CONFIRMED",
-      "label": "強多",
-      "strength": 0.0004,
+      "signal": "PENDING",
+      "label": "待確認（流量與存量衝突）",
+      "strength": 0.0022,
       "matrix_cell": "賣/買/大戶增"
     },
     {
       "date": "2026-09-30",
-      "signal": "CONFIRMED",
-      "label": "強多",
-      "strength": 0.0004,
+      "signal": "PENDING",
+      "label": "待確認（流量與存量衝突）",
+      "strength": 0.0022,
       "matrix_cell": "買/賣/大戶增"
     },
     {
       "date": "2026-10-01",
-      "signal": "CONFIRMED",
-      "label": "強多",
-      "strength": 0.0004,
+      "signal": "PENDING",
+      "label": "待確認（流量與存量衝突）",
+      "strength": 0.0022,
       "matrix_cell": "買/買/大戶增"
     },
     {
       "date": "2026-10-02",
       "signal": "PENDING",
       "label": "待確認（流量與存量衝突）",
-      "strength": 0.0321,
+      "strength": 0.0309,
       "matrix_cell": "賣/買/大戶增"
     },
     {
       "date": "2026-10-05",
       "signal": "PENDING",
       "label": "待確認（流量與存量衝突）",
-      "strength": 0.0321,
+      "strength": 0.0309,
       "matrix_cell": "買/買/大戶增"
     },
     {
       "date": "2026-10-06",
       "signal": "PENDING",
       "label": "待確認（流量與存量衝突）",
-      "strength": 0.0321,
+      "strength": 0.0309,
       "matrix_cell": "賣/買/大戶增"
     },
     {
       "date": "2026-10-07",
       "signal": "PENDING",
       "label": "待確認（流量與存量衝突）",
-      "strength": 0.0321,
+      "strength": 0.0309,
       "matrix_cell": "買/買/大戶增"
     },
     {
       "date": "2026-10-08",
       "signal": "CONFIRMED",
       "label": "強空",
-      "strength": 4.9295,
+      "strength": 4.9421,
       "matrix_cell": "賣/買/散戶增"
     },
     {
       "date": "2026-10-12",
       "signal": "CONFIRMED",
       "label": "強空",
-      "strength": 4.9295,
+      "strength": 4.9421,
       "matrix_cell": "賣/買/散戶增"
     },
     {
       "date": "2026-10-13",
       "signal": "CONFIRMED",
       "label": "強空",
-      "strength": 4.9295,
+      "strength": 4.9421,
       "matrix_cell": "賣/買/散戶增"
     },
     {
       "date": "2026-10-14",
       "signal": "CONFIRMED",
       "label": "強空",
-      "strength": 4.9295,
+      "strength": 4.9421,
       "matrix_cell": "賣/買/散戶增"
     },
     {
       "date": "2026-10-15",
       "signal": "CONFIRMED",
       "label": "強空",
-      "strength": 4.9295,
+      "strength": 4.9421,
       "matrix_cell": "賣/買/散戶增"
     },
     {
       "date": "2026-10-16",
       "signal": "CONFIRMED",
       "label": "強空",
-      "strength": 2.8796,
+      "strength": 2.8648,
       "matrix_cell": "賣/買/散戶增"
     },
     {
       "date": "2026-10-19",
       "signal": "CONFIRMED",
       "label": "強空",
-      "strength": 2.8796,
+      "strength": 2.8648,
       "matrix_cell": "賣/買/散戶增"
     },
     {
       "date": "2026-10-20",
       "signal": "CONFIRMED",
       "label": "強空",
-      "strength": 2.8796,
+      "strength": 2.8648,
       "matrix_cell": "賣/買/散戶增"
     },
     {
       "date": "2026-10-21",
       "signal": "CONFIRMED",
       "label": "強空",
-      "strength": 2.8796,
+      "strength": 2.8648,
       "matrix_cell": "賣/買/散戶增"
     },
     {
       "date": "2026-10-22",
       "signal": "CONFIRMED",
       "label": "強空",
-      "strength": 0.3367,
+      "strength": 0.3363,
       "matrix_cell": "賣/買/散戶增"
     },
     {
       "date": "2026-10-27",
       "signal": "CONFIRMED",
       "label": "強空",
-      "strength": 0.3367,
+      "strength": 0.3363,
       "matrix_cell": "買/買/散戶增"
     },
     {
       "date": "2026-10-28",
       "signal": "CONFIRMED",
       "label": "強空",
-      "strength": 0.3367,
+      "strength": 0.3363,
       "matrix_cell": "賣/買/散戶增"
     },
     {
       "date": "2026-10-29",
       "signal": "CONFIRMED",
       "label": "強空",
-      "strength": 0.3367,
+      "strength": 0.3363,
       "matrix_cell": "買/買/散戶增"
     },
     {
       "date": "2026-10-30",
       "signal": "CONFIRMED",
       "label": "強空",
-      "strength": 2.581,
+      "strength": 2.5799,
       "matrix_cell": "賣/買/散戶增"
     },
     {
       "date": "2026-11-02",
       "signal": "CONFIRMED",
       "label": "強空",
-      "strength": 2.581,
+      "strength": 2.5799,
       "matrix_cell": "賣/買/散戶增"
     },
     {
       "date": "2026-11-03",
       "signal": "CONFIRMED",
       "label": "強空",
-      "strength": 2.581,
+      "strength": 2.5799,
       "matrix_cell": "賣/買/散戶增"
     },
     {
       "date": "2026-11-04",
       "signal": "CONFIRMED",
       "label": "強空",
-      "strength": 2.581,
+      "strength": 2.5799,
       "matrix_cell": "賣/買/散戶增"
     },
     {
       "date": "2026-11-05",
       "signal": "CONFIRMED",
       "label": "強空",
-      "strength": 2.581,
+      "strength": 2.5799,
       "matrix_cell": "買/買/散戶增"
     },
     {
       "date": "2026-11-06",
       "signal": "CONFIRMED",
       "label": "強空",
-      "strength": 0.0067,
+      "strength": 0.0101,
       "matrix_cell": "賣/買/散戶增"
     },
     {
       "date": "2026-11-09",
       "signal": "CONFIRMED",
       "label": "強空",
-      "strength": 0.0067,
+      "strength": 0.0101,
       "matrix_cell": "賣/賣/散戶增"
     },
     {
       "date": "2026-11-10",
       "signal": "CONFIRMED",
       "label": "強空",
-      "strength": 0.0067,
+      "strength": 0.0101,
       "matrix_cell": "賣/買/散戶增"
     },
     {
       "date": "2026-11-11",
       "signal": "CONFIRMED",
       "label": "強空",
-      "strength": 0.0067,
+      "strength": 0.0101,
       "matrix_cell": "買/賣/散戶增"
     },
     {
       "date": "2026-11-12",
       "signal": "CONFIRMED",
       "label": "強空",
-      "strength": 0.0067,
+      "strength": 0.0101,
       "matrix_cell": "賣/賣/散戶增"
     },
     {
       "date": "2026-11-13",
       "signal": "CONFIRMED",
       "label": "強空",
-      "strength": 0.0567,
+      "strength": 0.0576,
       "matrix_cell": "買/賣/散戶增"
     },
     {
       "date": "2026-11-16",
       "signal": "CONFIRMED",
       "label": "強空",
-      "strength": 0.0567,
+      "strength": 0.0576,
       "matrix_cell": "賣/買/散戶增"
     },
     {
       "date": "2026-11-17",
       "signal": "CONFIRMED",
       "label": "強空",
-      "strength": 0.0567,
+      "strength": 0.0576,
       "matrix_cell": "賣/買/散戶增"
     },
     {
       "date": "2026-11-18",
       "signal": "CONFIRMED",
       "label": "強空",
-      "strength": 0.0567,
+      "strength": 0.0576,
       "matrix_cell": "賣/買/散戶增"
     },
     {
       "date": "2026-11-19",
       "signal": "CONFIRMED",
       "label": "強空",
-      "strength": 0.0567,
+      "strength": 0.0576,
       "matrix_cell": "買/賣/散戶增"
     },
     {
       "date": "2026-11-20",
       "signal": "CONFIRMED",
       "label": "強空",
-      "strength": 0.816,
+      "strength": 0.8112,
       "matrix_cell": "賣/買/散戶增"
     },
     {
       "date": "2026-11-23",
       "signal": "CONFIRMED",
       "label": "強空",
-      "strength": 0.816,
+      "strength": 0.8112,
       "matrix_cell": "賣/賣/散戶增"
     },
     {
       "date": "2026-11-24",
       "signal": "CONFIRMED",
       "label": "強空",
-      "strength": 0.816,
+      "strength": 0.8112,
       "matrix_cell": "買/賣/散戶增"
     },
     {
       "date": "2026-11-25",
       "signal": "CONFIRMED",
       "label": "強空",
-      "strength": 0.816,
+      "strength": 0.8112,
       "matrix_cell": "賣/買/散戶增"
     },
     {
       "date": "2026-11-26",
       "signal": "CONFIRMED",
       "label": "強空",
-      "strength": 0.816,
+      "strength": 0.8112,
       "matrix_cell": "賣/買/散戶增"
     },
     {
       "date": "2026-11-27",
       "signal": "CONFIRMED",
       "label": "強多",
-      "strength": 0.8935,
+      "strength": 0.8968,
       "matrix_cell": "賣/賣/大戶增"
     },
     {
       "date": "2026-11-30",
       "signal": "CONFIRMED",
       "label": "強多",
-      "strength": 0.8935,
+      "strength": 0.8968,
       "matrix_cell": "買/賣/大戶增"
     },
     {
       "date": "2026-12-01",
       "signal": "CONFIRMED",
       "label": "強多",
-      "strength": 0.8935,
+      "strength": 0.8968,
       "matrix_cell": "買/賣/大戶增"
     },
     {
       "date": "2026-12-02",
       "signal": "CONFIRMED",
       "label": "強多",
-      "strength": 0.8935,
+      "strength": 0.8968,
       "matrix_cell": "買/賣/大戶增"
     },
     {
       "date": "2026-12-03",
       "signal": "CONFIRMED",
       "label": "強多",
-      "strength": 0.8935,
+      "strength": 0.8968,
       "matrix_cell": "買/賣/大戶增"
     },
     {
       "date": "2026-12-04",
       "signal": "CONFIRMED",
       "label": "強空",
-      "strength": 0.0607,
+      "strength": 0.0611,
       "matrix_cell": "賣/買/散戶增"
     },
     {
       "date": "2026-12-07",
       "signal": "CONFIRMED",
       "label": "強空",
-      "strength": 0.0607,
+      "strength": 0.0611,
       "matrix_cell": "賣/買/散戶增"
     },
     {
       "date": "2026-12-08",
       "signal": "CONFIRMED",
       "label": "強空",
-      "strength": 0.0607,
+      "strength": 0.0611,
       "matrix_cell": "賣/賣/散戶增"
     },
     {
       "date": "2026-12-09",
       "signal": "CONFIRMED",
       "label": "強空",
-      "strength": 0.0607,
+      "strength": 0.0611,
       "matrix_cell": "買/賣/散戶增"
     },
     {
       "date": "2026-12-10",
       "signal": "CONFIRMED",
       "label": "強空",
-      "strength": 0.0607,
+      "strength": 0.0611,
       "matrix_cell": "賣/賣/散戶增"
     },
     {
       "date": "2026-12-11",
       "signal": "PROVISIONAL",
       "label": "暫定（集保未出）",
-      "strength": 0.9654,
+      "strength": 0.9648,
       "matrix_cell": "provisional"
     },
     {
       "date": "2026-12-14",
       "signal": "PROVISIONAL",
       "label": "暫定（集保未出）",
-      "strength": 0.9326,
+      "strength": 0.9313,
       "matrix_cell": "provisional"
     },
     {
       "date": "2026-12-15",
       "signal": "PROVISIONAL",
       "label": "暫定（集保未出）",
-      "strength": 0.1669,
+      "strength": 0.1662,
       "matrix_cell": "provisional"
     },
     {
       "date": "2026-12-16",
       "signal": "PROVISIONAL",
       "label": "暫定（集保未出）",
-      "strength": 0.9422,
+      "strength": 0.9417,
+      "matrix_cell": "provisional"
+    },
+    {
+      "date": "2026-12-17",
+      "signal": "PROVISIONAL",
+      "label": "暫定（集保未出）",
+      "strength": 0.2235,
       "matrix_cell": "provisional"
     }
   ]
