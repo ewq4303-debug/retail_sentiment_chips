@@ -492,6 +492,21 @@
       "delta_retail_shares_adj": -613900.0,
       "reconcile_ok": true,
       "tdcc_noise_flag": false
+    },
+    {
+      "snapshot_date": "2026-12-18",
+      "cutoff": "2026-12-17",
+      "window": [
+        "2026-12-11",
+        "2026-12-17"
+      ],
+      "sr_pct": 7.8559,
+      "hb_pct": 77.6613,
+      "scissor_level": 69.8054,
+      "scissor_momentum": -0.2095,
+      "delta_retail_shares_adj": 715136.0,
+      "reconcile_ok": true,
+      "tdcc_noise_flag": false
     }
   ]
 }
